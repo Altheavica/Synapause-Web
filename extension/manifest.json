@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Synapause",
   "description": "Lorem Ipsum Dolor Sit Amet.",
-  "version": "1.2.0",
+  "version": "1.2.1.1",
 
   "icons": {
     "16": "assets/icon16.png",
@@ -32,7 +32,7 @@
   "externally_connectable": {
       "matches": [
           "http://127.0.0.1/*",
-          "https://ghazy239.github.io/Synapause/*"
+          "https://altheavica.github.io/Synapause-Web/*"
       ]
   },
 
@@ -59,7 +59,7 @@
         "*://*.instagram.com/*",
         "*://tiktok.com/*",
         "*://*.tiktok.com/*",
-        "https://ghazy239.github.io/*"
+        "https://altheavica.github.io/*"
       ],
       "js": [
         "content.js"

@@ -24,7 +24,7 @@ document
 .getElementById("dashboard")
 .addEventListener("click",()=>{
     window.open(
-        "https://ghazy239.github.io/Synapause/home.html",
+        "https://altheavica.github.io/Synapause-Web/home.html",
         "_blank"
     );
 });

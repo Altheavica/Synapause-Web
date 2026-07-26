@@ -9,7 +9,7 @@ window.addEventListener("message", (event) => {
     }
 
     if (
-        event.origin !== "https://ghazy239.github.io" &&
+        event.origin !== "https://altheavica.github.io" &&
         !event.origin.startsWith("http://127.0.0.1:") &&
         !event.origin.startsWith("http://localhost:")
     ) {
